@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "756585331852",
+    "project_id": "medialerta-4a064",
+    "storage_bucket": "medialerta-4a064.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:756585331852:android:4d4f5a441c4e4000324fa9",
+        "android_client_info": {
+          "package_name": "com.example.medialerta"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSvWw9YAOmyC_SBBOpOxcZ7gzGW096bgU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
